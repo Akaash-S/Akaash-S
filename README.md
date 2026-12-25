@@ -44,7 +44,7 @@ I'm a B.Tech Information Technology student (graduating 2027) and my primary lan
 
 | <img src="assets/icons/graduation-cap.svg" width="18" align="absmiddle" alt="" /> Education | <img src="assets/icons/braces.svg" width="18" align="absmiddle" alt="" /> Core languages | <img src="assets/icons/target.svg" width="18" align="absmiddle" alt="" /> Problem solving | <img src="assets/icons/trophy.svg" width="18" align="absmiddle" alt="" /> Recognition |
 |:---:|:---:|:---:|:---:|
-| B.Tech IT, MSEC<br/>Class of 2027 | Java · Python<br/>SQL · TypeScript · Bash | 140+ LeetCode problems<br/>(Java, SQL) | Winner, Hackintym'25<br/>(college level) |
+| B.Tech IT, MSEC<br/>Class of 2027 | Java · Python<br/>SQL · TypeScript · Bash | 140+ LeetCode problems<br/>(Java, SQL) | Second Runner-up, Hackintym'25<br/>(college level) |
 
 </div>
 
